@@ -1,0 +1,33 @@
+*{
+    box-sizing: border-box;
+    
+    background-color: palegoldenrod;
+}
+.product_page{
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    width: 90%;
+    height: 90%;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    /* justify-content: space-between; */
+/*     flex-wrap: wrap-reverse; */
+
+}
+.additional_info{
+    position: relative;
+    top: 70px;
+    left: 20px;
+    align-content: right;
+    width: 25%;
+    height: 70%;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}

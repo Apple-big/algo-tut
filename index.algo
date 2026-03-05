@@ -1,0 +1,11 @@
+ALGORITHM add_three_numbers
+VAR
+    num1: INTEGER
+    num2: INTEGER
+    num3: INTEGER
+    total: INTEGER = 0
+BEGIN
+    total := num1 + num2 + num3
+   /*  RETURN total */
+END
+
